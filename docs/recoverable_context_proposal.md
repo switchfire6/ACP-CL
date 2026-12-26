@@ -1,8 +1,7 @@
 # Adam: next direction after the information audit
 
 **Status.** Design proposal, 2026-09-28, revised the same day after an
-independent critical review. Responds to
-[representation_learning_next_thread_prompt.md](representation_learning_next_thread_prompt.md).
+independent critical review.
 
 This is not a locked protocol, and no learner was fit for it. It relies on the
 post hoc information audit in

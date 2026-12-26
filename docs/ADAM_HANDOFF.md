@@ -259,8 +259,7 @@ remain live explanations.
 Do not run configs/representation_learning_main.json, sweep alpha/exposure, drop
 the delay cue, or relax the threshold to rescue this recipe. The main comparison
 is deliberately unrun. A new experiment needs a separately written hypothesis
-and protocol. Read reports/representation_learning_results.md and
-docs/representation_learning_next_thread_prompt.md before deciding what follows.
+and protocol. Read reports/representation_learning_results.md before deciding what follows.
 
 Source/config/protocol/scorer locks are recorded in
 runs/representation_learning_qualification/manifest.json. The audit restored48

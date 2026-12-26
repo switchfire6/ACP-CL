@@ -347,7 +347,7 @@ fragile (training state); and .32 from a trace (ACP).
 - **Joint persistence** (`docs/joint_persistence.md`): keep two participants
   functional; a bounded memory ranked by recurrence and survival relevance.
   "not a complete online reinforcement learner, an evolving population."
-- **User framing** (`docs/representation_learning_next_thread_prompt.md`):
+- **Initial framing**:
   "relationships that help entities persist under uncertain environments";
   unannounced recurrence; recoverable rather than perfect retention.
 - **Research review and deep-research report**: an adaptive critical-period
